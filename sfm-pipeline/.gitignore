@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/
+output/
+*.mov
+*.MOV
+*.mp4
+*.zip
+*.pth
+*.ply
